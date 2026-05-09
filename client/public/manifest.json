@@ -1,0 +1,29 @@
+{
+  "name": "InDrive Pro",
+  "short_name": "InDrive Pro",
+  "description": "Gestion financière professionnelle pour chauffeur InDrive",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07070F",
+  "theme_color": "#07070F",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["finance", "productivity"],
+  "lang": "fr",
+  "screenshots": [],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
